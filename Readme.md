@@ -35,7 +35,7 @@ Let-It-Snow/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/DevSood12/MakeItSnow-
 ```
 
 ### 2. Navigate to the project directory
@@ -57,7 +57,7 @@ Open `index.html` in your browser or use the Live Server extension in VS Code.
 
 ## 🌐 Live Demo
 
-[View Live Website](YOUR_DEPLOYED_WEBSITE_URL)
+[View Live Website](https://devsood12.github.io/MakeItSnow-/)
 
 ## 👨‍💻 Author
 
