@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #1b2a4a, #05070f);
+  font-family: "Poppins", sans-serif;
+}
+.scene {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.greeting {
+  color: #fff;
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  animation: glow 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow:
+      0 0 3px #fff,
+      0 0 8px #7fd1ff;
+  }
+
+  to {
+    text-shadow:
+      0 0 5px #fff,
+      0 0 12px #7fd1ff,
+      0 0 25px #7fd1ff,
+      0 0 40px #7fd1ff;
+  }
+}
+button {
+  margin-top: 30px;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 50px;
+  background: #e63946;
+  color: #fff;
+  font: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(230, 57, 70, 0.4);
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+.snowflake {
+  position: fixed;
+  top: -20px;
+  z-index: 1;
+  color: #fff;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translate(var(--drift), 105vh) rotate(360deg);
+  }
+}
